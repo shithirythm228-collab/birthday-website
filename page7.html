@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint"
+        content="width=device-width, initial-scale=1.0">
+        <title>Congratulations</title>
+
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: Arial, sans-serif;
+            }
+
+            body{
+                background: #f7c7dc;
+                height: 100vh;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                position: relative;
+                overflow: hidden;
+            }
+
+            .congrats{
+                font-size: 90px;
+                font-weight: bold;
+                color: #a68cf5;
+                text-shadow: 0 8px 15px rgba(166, 140, 245, 0.5);
+                margin-bottom: 100px;
+            }
+
+            .message{
+                font-size: 48px;
+                font-style: italic;
+                color: #143847;
+                text-align: center;
+            }
+
+            .next-btn{
+                position: absolute;
+                right: 80px;
+                bottom: 60px;
+                width: 340px;
+                height: 70px;
+                border: none;
+                border-radius: 40px;
+                background: linear-gradient(to right,#d83be4, #f3b0f3);
+                color: white;
+                font-size: 24px;
+                font-weight: bold;
+                cursor: pointer;
+            }
+
+            .next-btn:hover{
+                transform: scale(1.03);
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <h1 class="congrats">Congratulations!!</h1>
+        <div class="message">
+            YOU ARE ABSOLUTELY CORRECT
+        </div>
+
+        <button class="next-btn"
+        onclick="window.location.href='page8.html' ">
+            next
+</button>
+    </body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint"
+        content="width=device-width, initial-scale=1.0">
+        <title>Question 3</title>
+
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+
+            body{
+                background: #f8c4dc;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+            }
+
+            .container{
+                text-align: center;
+            }
+
+            .question{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin-bottom: 120px;
+            }
+
+            .number{
+                font-size: 170px;
+                font-weight: 900;
+                color: black;
+                margin-right: 30px;
+                line-height: 1;
+            }
+
+            .text{
+                font-size: 48px;
+                font-weight: 800;
+                color: black;
+            }
+
+            .options{
+                display: flex;
+                justify-content: center;
+                gap: 50px;
+            }
+
+            button{
+                width: 320px;
+                height: 95px;
+                border: none;
+                color: white;
+                font-size: 28px;
+                font-weight: bold;
+                cursor: pointer;
+                transition: 0.3s;
+            }
+
+            button:hover{
+                transform: scale(1.05);
+            }
+
+            .btn1{
+                background: linear-gradient(to right,#7b00ff,#d7a4ff);
+                border-radius: 12px;
+            }
+
+            .btn2{
+                background: linear-gradient(to right,#b300ff,#f4a6ff);
+                border-radius: 50px;
+            }
+
+            .btn3{
+                background: linear-gradient(to bottom,#233bff,#78a8ff);
+                border-radius: 0;
+            }
+        </style>
+    </head>
+    <body>
+
+        <div class="container">
+            <div class="question">
+                <div class="number">3</div>
+                <div class="text">How Much Do I Love You??</div>
+            </div>
+
+            <div class="options">
+                <button class="btn1"
+                onclick="window.location.href='page11.html'">
+            A lot 
+        </button>
+
+        <button class="btn2"
+        onclick="window.location.href='page11.html'">
+            Infinity
+</button>
+
+        <button class="btn3"
+        onclick="window.location.href='page11.html'">
+            Beyond your imagination
+        </button>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint"
+        content="width=device-width, initial-scale=1.0">
+        <title>Open Message</title>
+
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body{
+                height: 100vh;
+                background: #e8bfd7;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-family: Arial, sans-serif;
+            }
+
+            .container{
+                text-align: center;
+                position: relative;
+                width: 100%;
+            }
+
+            .main-text{
+                font-size: 140px;
+                font-weight: 900;
+                line-height: 0.9;
+                color: black;
+                font-family: Comic Sans MS, cursive;
+            }
+
+            .sub-text{
+                margin-top: 50px;
+                font-size: 48px;
+                font-weight: 900;
+                letter-spacing: 8px;
+                text-transform: uppercase;
+                color: black;
+            }
+
+            .next-btn{
+                position: fixed;
+                bottom: 40px;
+                right: 40px;
+                background: linear-gradient(
+                    90deg,
+                    #c43cff,
+                    #ff8ae6
+                );
+                color: white;
+                text-decoration: none;
+                padding: 15px 80px;
+                border-radius: 50px;
+                font-size: 22px;
+                font-weight: 600;
+                box-shadow: 0 10px 25px rgba(196, 60, 255, 0.35);
+                transition: 0.3s;
+            }
+
+            .next-btn:hover{
+                transform: translateY(-3px);
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="container">
+            <div class="main-text">
+                to open the<br>
+                message
+            </div>
+            <div class="sub-text">
+                YOU HAVE TO ANSWER SOME<br>
+                EASY QUESTIONS
+            </div>
+        </div>
+        <a href="page4.html" class="next-btn">okay</a>
+    </body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Question 5</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f7bfd8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    text-align:center;
+}
+
+.question{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    margin-bottom:60px;
+}
+
+.number{
+    font-size:170px;
+    font-weight:bold;
+    color:#000;
+    line-height:1;
+}
+
+.text{
+    font-size:55px;
+    font-weight:bold;
+    color:#000;
+    text-align:left;
+    line-height:1.2;
+}
+
+.options{
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+    margin-bottom:40px;
+}
+
+button{
+    width:280px;
+    height:90px;
+    border:none;
+    border-radius:20px;
+    color:white;
+    font-size:22px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.btn1{
+    background:linear-gradient(to right,#c52cc9,#f3a8e7);
+}
+
+.btn2{
+    background:#4250ff;
+}
+
+.btn3{
+    background:linear-gradient(to right,#8a00ff,#d8a4ff);
+}
+
+.last{
+    margin-top:15px;
+}
+
+.btn4{
+    width:300px;
+    height:100px;
+    background:#cfe7ff;
+    color:#000;
+    border:2px solid #999;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="question">
+        <div class="number">5</div>
+
+        <div class="text">
+            What will be the best gift in your<br>
+            this birthday??
+        </div>
+    </div>
+
+    <div class="options">
+        <button class="btn1" onclick="window.location.href='page15.html'">Shithi for lifetime</button>
+
+        <button class="btn2" onclick="window.location.href='page15.html'">Lots of hugs and kisses from me</button>
+
+        <button class="btn3" onclick="window.location.href='page15.html'">Our baby 🥺</button>
+    </div>
+
+    <div class="last">
+        <button class="btn4" onclick="window.location.href='page15.html'">i want all</button>
+    </div>
+
+</div>
+
+</body>
+</html>

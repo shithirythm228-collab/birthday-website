@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+,<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint"
+        content="width=device-width, initial-scale=1.0">
+        <title>Question 2</title>
+
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: Arial, sans-serif;
+            }
+
+            body{
+                background: #f8cfe0;
+                height: 100vh;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .question{
+                display: flex;
+                align-items: center;
+                gap: 25px;
+                margin-bottom: 120px;
+            }
+
+            .number{
+                font-size: 180px;
+                font-weight: 900;
+                color: black;
+                line-height: 1;
+                    }
+
+                    .text{
+                        font-size: 60px;
+                        font-weight: 700;
+                        color: black;
+                    }
+
+                    .buttons{
+                        display: flex;
+                        gap: 60px;
+                        flex-wrap: wrap;
+                        justify-content: center;
+                    }
+
+                    .btn{
+                        width: 340px;
+                        height: 130px;
+                        border: none;
+                        color: white;
+                        font-size: 28px;
+                        font-weight: bold;
+                        cursor: pointer;
+                        transition: 0.3s;
+                    }
+
+                    .btn:hover{
+                        transform: scale(1.05);
+                    }
+
+                    /* Button 1 */
+                    .btn1{
+                        background: linear-gradient(to bottom,#2b32ff,#8da1ff);
+                    }
+
+                    /* Button 2 */
+                    .btn2{
+                        background: linear-gradient(to right,#8a00ff,#d9b3ff);
+                        border-radius: 15px;
+                    }
+                    /* Button 3 */
+                    .btn3{
+                        background: linear-gradient(to right,#d04cff,#f3b6ff);
+                        border-radius: 70px;
+                    }
+        </style>
+    </head>
+    <body>
+        <div class="question">
+            <div class="number">2</div>
+            <div class="text">Who loves you the most??</div>
+        </div>
+
+        <div class="buttons">
+            <button class="btn btn1"
+            onclick="window.location.href='page9.html'">
+        Your girlfriend❤️
+    </button>
+
+    <button class="btn btn2"
+    onclick="window.location.href='page9.html'">
+         Your girlfriend❤️
+        </button>
+
+        <button class="btn btn3"
+        onclick="window.location.href='page9.html'">
+         Your girlfriend❤️
+        </button>
+        </div>
+    </body>
+</html>

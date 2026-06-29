@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint"
+        content="width=device-width, initial-scale=1.0">
+        <title>Are You Ready?</title>
+
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: Arial, sans-serif;
+            }
+
+            body{
+                background: #e8bfd2;
+                height: 100vh;
+                position: relative;
+                overflow: hidden;
+            }
+            
+            /* Handwritten text */
+            .message{
+                position: absolute;
+                top: 22%;
+                left: 22%;
+                color: #ff4b5c;
+                font-size: 95px;
+                font-family: cursive;
+                line-height: 0.9;
+                transform: rotate(-4deg);
+            }
+
+            /*Yes Button */
+            .yes-btn{
+                position: absolute;
+                bottom: 60px;
+                right: 70px;
+                width: 340px;
+                height: 70px;
+                border: none;
+                border-radius: 40px;
+                background: linear-gradient(to right,#c329d9,#f0b4f3);
+                color: white;
+                font-size: 28px;
+                font-weight: bold;
+                cursor: pointer;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+                transition: 0.3s;
+            }
+
+            .yes-btn:hover{
+                transform: scale(1.03);
+            }
+            </style>
+    </head>
+
+    <body>
+        <div class="message">
+            Are You<br>
+            Ready?
+        </div>
+
+        <button class="yes-btn"
+        onclick="window.location.href='page5.html'">
+    Yes
+</button>
+    </body>
+</html>

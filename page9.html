@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint"
+        content="width=device-width, initial-scale=1.0">
+        <title>Correct Page</title>
+
+        <!-- Script Font -->
+         <link
+         href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+         <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body{
+                width: 100%;
+                height: 100vh;
+                background: #efc1df;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                position: relative;
+                overflow: hidden;
+             }
+
+             /* Main Text */
+             .message{
+                font-family: 'Pacifico' , cursive;
+                font-size: 5rem;
+                color: #f8f4ff;
+                text-align: center;
+
+                text-shadow: 
+                    0 0 5px #9a7cff,
+                    0 0 10px #9a7cff,
+                    0 0 20px #9a7cff,
+                    0 0 35px #9a7cff;
+             }
+
+             /* Next Button */
+             .next-btn{
+                position: absolute;
+                bottom: 40px;
+                right: 50px;
+
+                width: 340px;
+                height: 80px;
+
+                border: none;
+                border-radius: 50px;
+                background-image: linear-gradient(
+                    90deg,
+                    #c127d8,
+                    #d75be6,
+                    #f1b5f4
+                );
+
+                color: white;
+                font-size: 24px;
+                font-weight: 600;
+                cursor: pointer;
+
+                box-shadow: 0 0 20px rgba(210, 90, 255, 0,5);
+                transition: 0.3s;
+             }
+
+             .next-btn:hover{
+                transform: scale(1.05);
+             }
+
+             /* Mobile */
+             @media(max-width:768px){
+                .message{
+                    font-size: 2.7rem;
+                    padding: 20px;
+                }
+
+                .next-btn{
+                    width: 220px;
+                    height: 60px;
+                    font-size: 18px;
+                    right: 20px;
+                    bottom: 25px;
+                }
+             }
+         </style>
+    </head>
+    <body>
+        <div class="message">
+            Correct!You Are Going Great
+        </div>
+
+        <button class="next-btn"
+        onclick="window.location.href='page10.html' ">
+    Next
+</button>
+    </body>
+</html>

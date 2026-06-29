@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Question 4</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f8bfd8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    text-align:center;
+}
+
+.question{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:120px;
+}
+
+.number{
+    font-size:170px;
+    font-weight:900;
+    color:#000;
+    margin-right:35px;
+    line-height:1;
+}
+
+.text{
+    font-size:50px;
+    font-weight:700;
+    color:#000;
+}
+
+.options{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+button{
+    width:340px;
+    height:95px;
+    border:none;
+    font-size:30px;
+    font-weight:bold;
+    color:white;
+    cursor:pointer;
+    transition:.2s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.btn1{
+    border-radius:50px;
+    background:linear-gradient(to right,#c13bd6,#f6a9e7);
+}
+
+.btn2{
+    border-radius:50px;
+    background:#4d56f0;
+}
+
+.btn3{
+    border-radius:8px;
+    background:linear-gradient(to right,#8b00ff,#c89cff);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="question">
+        <div class="number">4</div>
+        <div class="text">Who is in your heart??</div>
+    </div>
+
+    <div class="options">
+        <button class="btn1" onclick="window.location.href='page13.html'">Me 😊</button>
+        <button class="btn2" onclick="window.location.href='page13.html'">Me 😊</button>
+        <button class="btn3" onclick="window.location.href='page13.html'">Me 😊</button>
+    </div>
+
+</div>
+</body>
+</html>

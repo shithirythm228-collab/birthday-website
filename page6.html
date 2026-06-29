@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint"
+        content="width=device-width, initial-scale=1.0">
+        <title>QUESTION 1</title>
+
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: Arial, sans-serif;
+            }
+            
+            body{
+                background: #f8c8dd;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                min-height: 100vh;
+            }
+
+            .container{
+                text-align: center;
+            }
+
+            .question{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 30px;
+                margin-bottom: 80px;
+            }
+
+            .number{
+                font-size: 220px;
+                font-weight: 900;
+                color: black;
+                line-height: 1;
+            }
+
+            .text{
+                font-size: 55px;
+                font-weight: bold;
+                color: black;
+                text-align: left;
+                max-width: 900px;
+            }
+
+            .buttons{
+                display: flex;
+                gap: 60px;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+
+            .btn{
+                text-decoration: none;
+                color: white;
+                font-size: 28px;
+                font-weight: bold;
+                padding: 30px 70px;
+                border-radius: 30px;
+                transition: 0.3s;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            }
+
+            .btn:hover{
+                transform: scale(1.05);
+            }
+
+            .btn1{
+                background: linear-gradient(to right,#7b00ff,#d7a8ff);
+            }
+
+            .btn2{
+                background: #4c5cff;
+                border-radius: 50px;
+            }
+
+            .btn3{
+                background: linear-gradient(to right, #d53cff, #f7b8e9);
+                border-radius: 50px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="question">
+                <div class="text">
+                    Who is the cutest person in your life??
+                     </div>
+            </div>
+            <div class="buttons">
+                <a href="page7.html" class="btn btn1">Me😚 </a>
+                <a href="page7.html" class="btn btn2">Also me😚</a>
+                <a href="page7.html" class="btn btn3">Definitely me😚</a>
+            </div>
+        </div>
+    </body>
+</html>
